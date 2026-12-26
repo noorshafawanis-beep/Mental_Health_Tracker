@@ -38,7 +38,7 @@ vectorizer, model = load_artifacts()
 
 st.title("Mental Health Text Classifier")
 st.caption("CT052-3-M-NLP: supervised text classification demo. "
-           "Model: tuned Logistic Regression (7 classes).")
+           "Model: tuned Logistic Regression (7 classes). Created by NSS")
 
 st.warning(
     "This is a classroom demonstration of text classification. It is not a "
